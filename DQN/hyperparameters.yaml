@@ -1,0 +1,12 @@
+cartpole1:
+  env_id: "CartPole-v1"
+  replay_buffer_size: 10000
+  mini_batch_size: 32
+  epsilon_init: 1
+  epsilon_decay: 0.9995
+  epsilon_min: 0.05
+  discount_factor_g: 0.99
+  learning_rate_a: 0.001
+  fc1_nodes: 512
+  network_sync_rate: 100
+  stop_on_reward: 100000
